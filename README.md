@@ -2,6 +2,10 @@
 
 # Laravel Rust beehiiv
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-beehiiv?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-beehiiv/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-beehiiv/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-beehiiv/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-beehiiv?style=flat-square)](LICENSE.md)
+
 [beehiiv](https://www.beehiiv.com/) API v2 client for [Laravel for Rust](https://laravel.com/rust): publications, subscriptions, posts, segments, automations and the referral program.
 
 Rust port of [jeffersongoncalves/laravel-beehiiv](https://github.com/jeffersongoncalves/laravel-beehiiv).
