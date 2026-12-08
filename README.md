@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-beehiiv](https://github.com/jeffersongo
 
 ```toml
 [dependencies]
-laravel-rust-beehiiv = "0.1"
+jeffersongoncalves-laravel-rust-beehiiv = "0.1"
 ```
 
 ```rust

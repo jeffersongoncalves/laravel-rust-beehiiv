@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-beehiiv"
+name = "jeffersongoncalves-laravel-rust-beehiiv"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "beehiiv API v2 client for Laravel for Rust: publications, subscri
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-beehiiv"
 keywords = ["laravel", "beehiiv", "newsletter", "email-marketing", "api-client"]
+
+[lib]
+name = "laravel_rust_beehiiv"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
